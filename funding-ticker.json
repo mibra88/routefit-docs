@@ -1,24 +1,6 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "calls": [
-  {
-   "name": "BridgeAI Deployment Catalyst: AI for Assurance and Compliance",
-   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
-   "closes": "2026-12-08T11:00:00Z",
-   "label": "8 Dec 2026"
-  },
-  {
-   "name": "BridgeAI Deployment Catalyst: AI for Decision Critical Systems",
-   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2598/overview/cfb35198-55fc-4aad-afa1-86a260bfaddf",
-   "closes": "2026-12-08T11:00:00Z",
-   "label": "8 Dec 2026"
-  },
-  {
-   "name": "BridgeAI Deployment Catalyst: AI for Operational Systems",
-   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2599/overview/1931f35c-87fe-4b6a-a718-a61a2d00e86a",
-   "closes": "2026-12-08T11:00:00Z",
-   "label": "8 Dec 2026"
-  },
   {
    "name": "Manufacturing Scale-up Network Plus (UKRI/EPSRC)",
    "url": "https://www.ukri.org/opportunity/manufacturing-scale-up-network-plus/",
@@ -30,6 +12,24 @@
    "url": "https://www.ukri.org/opportunity/manufacturing-scale-up-research-and-innovation-automotive-and-aerospace/",
    "closes": "2026-12-09T16:00:00Z",
    "label": "9 Dec 2026"
+  },
+  {
+   "name": "BridgeAI Deployment Catalyst: AI for Assurance and Compliance",
+   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2597/overview/7ec02a95-73e5-4928-8104-67a9f1b279e3",
+   "closes": "2026-12-10T11:00:00Z",
+   "label": "10 Dec 2026"
+  },
+  {
+   "name": "BridgeAI Deployment Catalyst: AI for Decision Critical Systems",
+   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2598/overview/cfb35198-55fc-4aad-afa1-86a260bfaddf",
+   "closes": "2026-12-10T11:00:00Z",
+   "label": "10 Dec 2026"
+  },
+  {
+   "name": "BridgeAI Deployment Catalyst: AI for Operational Systems",
+   "url": "https://apply-for-innovation-funding.service.gov.uk/competition/2599/overview/1931f35c-87fe-4b6a-a718-a61a2d00e86a",
+   "closes": "2026-12-10T11:00:00Z",
+   "label": "10 Dec 2026"
   },
   {
    "name": "UK-Singapore Collaborative R&D 2026",
